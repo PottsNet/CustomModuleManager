@@ -672,4 +672,47 @@ class ModuleUpdateServiceConfiguration
 
         return;
     }
+	,
+"_potts_modern_theme_": {
+  "update_service": "GithubModuleUpdate",
+  "params": {
+    "github_repo": "PottsNet/potts-modern-theme",
+    "tag_prefix": "v",
+    "is_theme": true,
+    "category": "theme",
+    "title": "Potts Modern Theme",
+    "description": "A modern, responsive heritage theme for webtrees 2.2, with improved navigation, cards, individual pages and interactive tree styling."
+  }
+},
+"_potts_historical_facts_": {
+  "update_service": "GithubModuleUpdate",
+  "params": {
+    "github_repo": "PottsNet/potts-historical-facts",
+    "tag_prefix": "v",
+    "category": "fact",
+    "title": "Potts Historical Facts",
+    "description": "Displays sourced regional historical events alongside an individual's life facts."
+  }
+},
+"_potts_seo_helper_": {
+  "update_service": "GithubModuleUpdate",
+  "params": {
+    "github_repo": "PottsNet/potts-seo-helper",
+    "tag_prefix": "v",
+    "category": "frontend",
+    "title": "Potts SEO Helper",
+    "description": "Adds genealogy-focused SEO metadata, robots.txt and sitemap helpers for webtrees."
+  }
+},
+"_potts_admin_shortcuts_": {
+  "update_service": "GithubModuleUpdate",
+  "params": {
+    "github_repo": "PottsNet/potts-admin-shortcuts",
+    "tag_prefix": "v",
+    "category": "admin",
+    "title": "Potts Administration Shortcuts",
+    "description": "Adds an administrator-only My Page block with shortcut links to common webtrees administration pages."
+  }
+}
+
 }
